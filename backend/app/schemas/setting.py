@@ -55,8 +55,10 @@ class SearchConfig(BaseModel):
     """
 
     sources: list[
-        Literal["bing", "duckduckgo", "searxng", "deepseek", "tavily", "jina", "custom"]
-    ] = Field(default_factory=lambda: ["bing", "duckduckgo"], min_length=1, max_length=7)
+        Literal[
+            "bing", "duckduckgo", "searxng", "deepseek", "tavily", "jina", "custom", "webrouter"
+        ]
+    ] = Field(default_factory=lambda: ["bing", "duckduckgo"], min_length=1, max_length=8)
     # 自建 SearXNG 实例根地址，例如 http://localhost:8080
     searxng_url: str = Field(default="", max_length=512)
     # 搜索深度。默认「标准」：只给摘要的搜索回答不了"这个岗位具体做什么"。

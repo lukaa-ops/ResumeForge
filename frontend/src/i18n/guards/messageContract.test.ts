@@ -43,6 +43,7 @@ const EXEMPT_FIXTURES = {
   "searchCard.source.deepseek": "DeepSeek",
   "searchCard.source.tavily": "Tavily",
   "searchCard.source.jina": "Jina",
+  "searchCard.source.webrouter": "WebRouter",
   // 版本号是记号（v1 / v2 …），两种语言写法相同。
   "writing.version.label": "v{index}",
   // 合成服务档位与转写服务商都是品牌名：中文界面同样写 "DeepSeek"。

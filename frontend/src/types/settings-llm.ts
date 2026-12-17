@@ -134,7 +134,7 @@ export interface LLMThinkingResult {
 
 /** 联网搜索的来源。协议值，提交给后端，不翻译。 */
 export type SearchSource =
-  "bing" | "duckduckgo" | "searxng" | "deepseek" | "tavily" | "jina" | "custom";
+  "bing" | "duckduckgo" | "searxng" | "deepseek" | "tavily" | "jina" | "custom" | "webrouter";
 
 /** 自定义搜索的两套协议模板（CR-09）：Kimi 预置端点，通用模板要自己填。 */
 export type CustomSearchTemplate = "moonshot" | "generic";

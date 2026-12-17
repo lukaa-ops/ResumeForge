@@ -53,6 +53,7 @@ export const EQUALITY_EXEMPT_KEYS = {
   "searchCard.source.deepseek": "Provider brand name, identical in both languages",
   "searchCard.source.tavily": "Provider brand name, identical in both languages",
   "searchCard.source.jina": "Provider brand name, identical in both languages",
+  "searchCard.source.webrouter": "Product brand name, identical in both languages",
   // 版本徽章是记号（v1 / v2…）而不是散文：字母是记号的一部分，中文侧也不能写成"第 1 版"，
   // 否则版本条与文档、测试里对同一个功能的叫法就对不上。
   "writing.version.label": "Version token v1/v2, identical in both languages",

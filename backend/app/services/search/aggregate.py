@@ -54,6 +54,7 @@ from .fusion import blend, rrf_scores
 from .page_reader import fetch_page_text
 from .providers.jina import search_jina
 from .providers.tavily import search_tavily
+from .providers.webrouter import search_webrouter
 from .searxng import search_searxng
 from .status import (
     CONFIG,
@@ -227,6 +228,11 @@ async def _from_jina(query: str, api_key: str, limit: int) -> Any:
     return await search_jina(query, api_key=api_key, limit=limit)
 
 
+async def _from_webrouter(query: str, limit: int) -> Any:
+    """WebRouter：免密钥，只在用户勾选时参与（失败语义同 Tavily / Jina）。"""
+    return await search_webrouter(query, limit=limit)
+
+
 def _fuse(groups: list[_Group]) -> list[dict[str, str]]:
     """按 RRF 融合各来源名次，同分再用 ``official_like_score`` 做 tie-break。
 
@@ -337,6 +343,8 @@ async def _run_sources(
             )
         elif source == "jina":
             plans.append(("jina", _from_jina(search_query, config.jina_api_key, per_source_limit)))
+        elif source == "webrouter":
+            plans.append(("webrouter", _from_webrouter(search_query, per_source_limit)))
         elif source == "custom":
             # CR-09：配置解析与调用都在 custom 模块里（aggregate 只剩接线）。
             plans.append(("custom", custom_plan(search_query, config, per_source_limit)))

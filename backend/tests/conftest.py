@@ -274,6 +274,7 @@ def no_real_search_network(monkeypatch):
     monkeypatch.setattr("app.services.search.aggregate.bing_search", empty_results)
     monkeypatch.setattr("app.services.search.aggregate.search_duckduckgo", empty_results)
     monkeypatch.setattr("app.services.search.aggregate.search_searxng", empty_results)
+    monkeypatch.setattr("app.services.search.aggregate.search_webrouter", empty_results)
     monkeypatch.setattr("app.services.search.aggregate.search_deepseek", empty_results)
     monkeypatch.setattr("app.services.search.aggregate.fetch_deepseek_text", empty_page)
     monkeypatch.setattr("app.services.search.aggregate.fetch_page_text", empty_page)

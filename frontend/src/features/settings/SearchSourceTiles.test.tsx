@@ -70,6 +70,15 @@ afterEach(() => {
 });
 
 describe("SearchSourceTiles", () => {
+  it("offers WebRouter as a keyless source that is off by default", () => {
+    const onChange = renderTiles();
+    const box = screen.getByRole("checkbox", { name: t("searchCard.source.webrouter") });
+    expect(box).not.toBeChecked();
+    expect(screen.getByText(t("searchCard.source.note.webrouter"))).toBeInTheDocument();
+    fireEvent.click(box);
+    expect(onChange).toHaveBeenCalledWith({ sources: ["bing", "duckduckgo", "webrouter"] });
+  });
+
   it("tests the typed DeepSeek key and shows the latency (CR-04)", async () => {
     renderTiles({ sources: ["bing", "deepseek"], deepseek_api_key: "sk-live-abcdef" });
 

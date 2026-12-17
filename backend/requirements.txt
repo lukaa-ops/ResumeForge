@@ -63,3 +63,9 @@ pypinyin==0.55.0
 # replace the certificate, and certifi carries none of those roots, so verification
 # always fails. Pure Python, no transitive deps, imported only when the switch is on.
 truststore==0.10.4
+# Optional keyless web search source (Settings > web search > WebRouter, off by
+# default): one search call in front of several keyless backends, falling back to the
+# next one on failure. Apache-2.0, pure Python with wheels. The router is built with
+# use_environment=False, so it never reads provider keys from the environment.
+# Needs only httpx, pydantic and typing-extensions, which are already pinned here.
+webrouter==0.19.0

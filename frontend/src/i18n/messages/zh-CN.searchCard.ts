@@ -63,6 +63,8 @@ const searchCard = {
   /** 品牌名，同上。 */
   "searchCard.source.tavily": "Tavily",
   "searchCard.source.jina": "Jina",
+  /** 品牌名：两种语言写法相同，登记在 equalityExemptions。 */
+  "searchCard.source.webrouter": "WebRouter",
   "searchCard.source.custom": "自定义",
   "searchCard.source.note.custom": "自带的搜索接口，按模板配端点",
 
@@ -119,6 +121,7 @@ const searchCard = {
   "searchCard.source.note.deepseek": "需要 API Key，按量付费",
   "searchCard.source.note.tavily": "需要 API Key，按量付费",
   "searchCard.source.note.jina": "需要 API Key，有免费额度",
+  "searchCard.source.note.webrouter": "免密钥，依次尝试多个免密钥后端",
   "searchCard.tavily.keyAria": "Tavily 搜索 API Key",
   "searchCard.tavily.keyPlaceholder": "粘贴以 tvly- 开头的 Key",
   "searchCard.tavily.keyRule": "留空并保存 = 移除 Tavily Key；助手搜索会少一条来源。",

@@ -6,6 +6,8 @@
 
 ### Added
 
+- **联网搜索新增可选的「WebRouter」来源（免密钥，默认不勾选）。** 在「设置 → 助手行为 → 联网搜索」勾选后，与其它来源并发查询、合并去重；它按顺序尝试多个免密钥搜索后端，某个失败或没有结果时换下一个，不需要也不读取任何搜索 Key（构造时 `use_environment=False`）。新增后端依赖 `webrouter==0.19.0`（Apache-2.0，纯 Python，只依赖已有的 httpx、pydantic、typing-extensions）；默认来源（Bing + DuckDuckGo）不变。
+
 ### Fixed
 
 ### Changed

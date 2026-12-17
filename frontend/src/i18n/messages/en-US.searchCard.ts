@@ -37,6 +37,7 @@ const searchCard = {
   "searchCard.source.deepseek": "DeepSeek",
   "searchCard.source.tavily": "Tavily",
   "searchCard.source.jina": "Jina",
+  "searchCard.source.webrouter": "WebRouter",
   "searchCard.source.custom": "Custom",
   "searchCard.source.note.custom": "Your own search endpoint, configured by template",
 
@@ -87,6 +88,7 @@ const searchCard = {
   "searchCard.source.note.deepseek": "Needs an API key; pay as you go",
   "searchCard.source.note.tavily": "Needs an API key; pay as you go",
   "searchCard.source.note.jina": "Needs an API key; free tier available",
+  "searchCard.source.note.webrouter": "No key needed; tries several keyless backends in turn",
   "searchCard.tavily.keyAria": "Tavily API key",
   "searchCard.tavily.keyPlaceholder": "Paste a key starting with tvly-",
   "searchCard.tavily.keyRule":

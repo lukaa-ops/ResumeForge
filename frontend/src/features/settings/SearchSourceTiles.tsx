@@ -69,6 +69,12 @@ const SOURCE_OPTIONS: SourceOption[] = [
     labelKey: "searchCard.source.jina",
     noteKey: "searchCard.source.note.jina",
   },
+  // 免密钥的开源搜索库：按顺序尝试多个免密钥后端（默认不勾选）。
+  {
+    value: "webrouter",
+    labelKey: "searchCard.source.webrouter",
+    noteKey: "searchCard.source.note.webrouter",
+  },
   // CR-09：用户自带的大模型搜索接口（v1 只有一套，模板决定端点与字段映射）。
   {
     value: "custom",
